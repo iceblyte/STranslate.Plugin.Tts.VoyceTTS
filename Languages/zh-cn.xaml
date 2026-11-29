@@ -1,0 +1,68 @@
+
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- General -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Settings">设置</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Mode">运行模式</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Online">在线</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Offline">离线</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Auto">自动</sys:String>
+
+    <!-- Online settings -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_EndpointPreset">服务预设</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Custom">自定义</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_BaseUrl">在线地址</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_ApiKey">API Key</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Voice">在线音色</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style">在线风格</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Speed">在线语速 (0.5-2.0)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Volume">在线音量 (raw, 默认 0)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Pitch">在线音调 (-50-50)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Timeout">超时秒数 (5-300)</sys:String>
+
+    <!-- Windows SAPI -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Fallback">在线失败时自动使用 Windows SAPI</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiVoice">SAPI 语音</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiRate">SAPI 语速 (-10-10)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiVolume">SAPI 音量 (0-100)</sys:String>
+
+    <!-- Buttons -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_RefreshVoices">刷新语音</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestOnline">在线试听</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestOffline">离线试听</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineTestText">VoyceTTS 在线语音测试</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineTestText">VoyceTTS 离线语音测试</sys:String>
+
+    <!-- Status messages -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoVoices">未检测到 Windows 语音包。</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_VoicesDetected">检测到 {0} 个 Windows 语音。</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_VoicesFailed">读取 Windows 语音失败：{0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestingOnline">正在测试在线语音...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestingOffline">正在测试离线语音...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineSuccess">在线播放成功。</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineSuccess">离线播放成功。</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineFailed">在线测试失败：{0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineFailed">离线测试失败：{0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoOnlineAudio">TTS 服务返回空音频。</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoSapiVoice">Windows 未安装可用语音，请在系统的语言和语音设置中安装语音包。</sys:String>
+
+    <!-- Help -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_EndpointHint">Wangwangit 使用网页端当前协议；Okraworks 保留原始查询串。URL 保持可编辑，选中预设会自动填入对应地址。</sys:String>
+
+    <!-- Speaking styles -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_general">通用</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_assistant">智能助手</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_chat">聊天对话</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_customerservice">客服专业</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_newscast">新闻播报</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_affectionate">亲切温暖</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_calm">平静舒缓</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_cheerful">愉快欢乐</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_gentle">温和柔美</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_lyrical">抒情诗意</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_serious">严肃正式</sys:String>
+
+</ResourceDictionary>
