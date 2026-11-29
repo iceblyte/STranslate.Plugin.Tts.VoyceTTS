@@ -1,0 +1,13 @@
+
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Settings">Settings</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Mode">Mode</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Online">Online</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Offline">Offline</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Auto">Auto</sys:String>
+
+</ResourceDictionary>

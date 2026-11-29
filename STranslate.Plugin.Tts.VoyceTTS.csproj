@@ -28,6 +28,7 @@
     <Content Include="plugin.json" CopyToOutputDirectory="Always" />
     <Content Include="icon.png" CopyToOutputDirectory="Always" />
     <None Include="icon.svg" />
+    <Page Remove="Languages\*.xaml" />
     <Content Include="Languages\*.*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
