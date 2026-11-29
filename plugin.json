@@ -3,7 +3,7 @@
     "Name": "VoyceTTS",
     "Description": "Free Edge-compatible online TTS with Windows SAPI offline fallback",
     "Author": "iceblyte",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "Website": "https://github.com/iceblyte/STranslate.Plugin.Tts.VoyceTTS",
     "ExecuteFileName": "STranslate.Plugin.Tts.VoyceTTS.dll",
     "IconPath": "icon.png"

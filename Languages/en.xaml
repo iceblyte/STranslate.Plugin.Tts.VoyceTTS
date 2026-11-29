@@ -4,10 +4,65 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:sys="clr-namespace:System;assembly=mscorlib">
 
+    <!-- General -->
     <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Settings">Settings</sys:String>
     <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Mode">Mode</sys:String>
     <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Online">Online</sys:String>
     <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Offline">Offline</sys:String>
     <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Auto">Auto</sys:String>
+
+    <!-- Online settings -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_EndpointPreset">Service preset</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Custom">Custom</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_BaseUrl">Online URL</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_ApiKey">API Key</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Voice">Online voice</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style">Speaking style</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Speed">Speed (0.5-2.0)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Volume">Volume (raw, default 0)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Pitch">Pitch (-50-50)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Timeout">Timeout (5-300s)</sys:String>
+
+    <!-- Windows SAPI -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Fallback">Fall back to Windows SAPI when online synthesis fails</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiVoice">SAPI voice</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiRate">SAPI rate (-10-10)</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_SapiVolume">SAPI volume (0-100)</sys:String>
+
+    <!-- Buttons -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_RefreshVoices">Refresh voices</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestOnline">Test online</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestOffline">Test offline</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineTestText">VoyceTTS online speech test</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineTestText">VoyceTTS offline speech test</sys:String>
+
+    <!-- Status messages -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoVoices">No Windows voices detected.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_VoicesDetected">Detected {0} Windows voices.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_VoicesFailed">Failed to load Windows voices: {0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestingOnline">Testing online speech...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_TestingOffline">Testing offline speech...</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineSuccess">Online playback successful.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineSuccess">Offline playback successful.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OnlineFailed">Online test failed: {0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_OfflineFailed">Offline test failed: {0}</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoOnlineAudio">The TTS service returned no audio.</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_NoSapiVoice">No Windows voices are installed. Install a voice in Windows language and speech settings.</sys:String>
+
+    <!-- Help -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_EndpointHint">Wangwangit uses the current web protocol. Okraworks preserves the original query string. The URL remains editable and is filled automatically when a preset is selected.</sys:String>
+
+    <!-- Speaking styles -->
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_general">General</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_assistant">Assistant</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_chat">Chat</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_customerservice">Customer service</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_newscast">Newscast</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_affectionate">Affectionate</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_calm">Calm</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_cheerful">Cheerful</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_gentle">Gentle</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_lyrical">Lyrical</sys:String>
+    <sys:String x:Key="STranslate_Plugin_Tts_VoyceTTS_Style_serious">Serious</sys:String>
 
 </ResourceDictionary>

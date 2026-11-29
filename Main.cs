@@ -11,15 +11,21 @@ public sealed class Main : ITtsPlugin
     private IPluginContext _context = null!;
     private Settings _settings = null!;
     private SettingsView? _view;
+    private Localization? _localization;
 
     public void Init(IPluginContext context)
     {
         _context = context;
         _settings = context.LoadSettingStorage<Settings>();
+        _localization ??= new Localization(context.MetaData.PluginDirectory);
     }
 
     public Control GetSettingUI() => _view ??= new SettingsView(this);
-    public void Dispose() => _view?.Dispose();
+    public void Dispose()
+    {
+        try { _view?.Dispose(); }
+        finally { _localization?.Dispose(); }
+    }
 
     public async Task PlayAudioAsync(string text, CancellationToken cancellationToken = default)
     {
@@ -47,7 +53,8 @@ public sealed class Main : ITtsPlugin
             Headers = VoyceTtsProtocol.CreateRequestHeaders(_settings)
         };
         var bytes = await _context.HttpService.PostAsBytesAsync(url, body, options, cancellationToken);
-        if (bytes.Length == 0) throw new InvalidOperationException("TTS 服务返回空音频");
+        if (bytes.Length == 0)
+            throw new InvalidOperationException(Translate("NoOnlineAudio"));
         await _context.AudioPlayer.PlayAsync(new AudioData(bytes, AudioFormat.Mp3), cancellationToken);
     }
 
@@ -57,7 +64,7 @@ public sealed class Main : ITtsPlugin
         using var synth = new SpeechSynthesizer();
         var installedVoices = synth.GetInstalledVoices().Where(v => v.Enabled).ToArray();
         if (installedVoices.Length == 0)
-            throw new InvalidOperationException("Windows 未安装可用语音，请在系统的语言和语音设置中安装语音包。");
+            throw new InvalidOperationException(Translate("NoSapiVoice"));
 
         synth.SelectVoice(ResolveSapiVoice(installedVoices));
         synth.Rate = Math.Clamp(_settings.SapiRate, -10, 10);
@@ -95,5 +102,6 @@ public sealed class Main : ITtsPlugin
     }
 
     internal void Save() => _context.SaveSettingStorage<Settings>();
+    internal string Translate(string key) => _context.GetTranslation(Localization.Prefix + key);
     internal Settings CurrentSettings => _settings;
 }

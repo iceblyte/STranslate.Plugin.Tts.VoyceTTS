@@ -14,26 +14,26 @@ internal static class VoyceTtsProtocol
     internal const string DefaultApiKey = "okraworks";
     internal const string BrowserUserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Edg/128.0.0.0";
 
-    internal static readonly IReadOnlyList<VoyceStyleOption> StyleOptions = new[]
+    internal static readonly IReadOnlyList<string> StyleOptions = new[]
     {
-        new VoyceStyleOption("general", "通用"),
-        new VoyceStyleOption("assistant", "智能助手"),
-        new VoyceStyleOption("chat", "聊天对话"),
-        new VoyceStyleOption("customerservice", "客服专业"),
-        new VoyceStyleOption("newscast", "新闻播报"),
-        new VoyceStyleOption("affectionate", "亲切温暖"),
-        new VoyceStyleOption("calm", "平静舒缓"),
-        new VoyceStyleOption("cheerful", "愉快欢乐"),
-        new VoyceStyleOption("gentle", "温和柔美"),
-        new VoyceStyleOption("lyrical", "抒情诗意"),
-        new VoyceStyleOption("serious", "严肃正式"),
+        DefaultStyle,
+        "assistant",
+        "chat",
+        "customerservice",
+        "newscast",
+        "affectionate",
+        "calm",
+        "cheerful",
+        "gentle",
+        "lyrical",
+        "serious",
     };
 
     internal static readonly IReadOnlyList<VoyceEndpointOption> EndpointOptions = new[]
     {
         new VoyceEndpointOption(TtsEndpointPreset.Wangwangit, "Wangwangit", WangwangitUrl, string.Empty),
         new VoyceEndpointOption(TtsEndpointPreset.Okraworks, "Okraworks", OkraworksUrl, DefaultApiKey),
-        new VoyceEndpointOption(TtsEndpointPreset.Custom, "自定义", WangwangitUrl, string.Empty),
+        new VoyceEndpointOption(TtsEndpointPreset.Custom, nameof(TtsEndpointPreset.Custom), WangwangitUrl, string.Empty),
     };
 
     internal static string ResolveSpeechUrl(string? url, TtsEndpointPreset preset = TtsEndpointPreset.Wangwangit)
@@ -162,8 +162,6 @@ internal static class VoyceTtsProtocol
 
     private static string TrimTrailingSlash(string value) => value.Length > 1 && value.EndsWith('/') ? value.TrimEnd('/') : value;
 }
-
-internal sealed record VoyceStyleOption(string Value, string Label);
 
 internal sealed record VoyceEndpointOption(TtsEndpointPreset Value, string Label, string Url, string ApiKey);
 
